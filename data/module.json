@@ -1,0 +1,13 @@
+{
+  "studio": "SDXL PONY ILLUSTRIOUS DMD2 Workflow By",
+  "version": "v3.9.2",
+  "buildId": "fe7788b0",
+  "cudaBackend": "cuda-12.8-x64",
+  "quantization": "GGUF_Q4_K_M / FP8",
+  "attention": "sageattention_triton",
+  "server": {
+    "host": "127.0.0.1",
+    "port": 7860,
+    "openBrowser": true
+  }
+}
