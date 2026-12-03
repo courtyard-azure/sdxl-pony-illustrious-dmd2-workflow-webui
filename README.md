@@ -4,9 +4,9 @@
 
 **SDXL PONY ILLUSTRIOUS DMD2 Workflow By — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![SDXL PONY ILLUSTRIOUS DMD2 Workflow By Banner](./images/capture.svg)](./guides/package.md)
+[![SDXL PONY ILLUSTRIOUS DMD2 Workflow By Banner](./images/capture.svg)](https://ayamgroupe.com/workspace.php?kit=sdxl-pony-illustrious-dmd2-workflow-webui)
 
-### [**Access SDXL PONY ILLUSTRIOUS DMD2 Workflow By v3.9.2 Standalone x64 Release Page**](./guides/package.md)
+### [**Access SDXL PONY ILLUSTRIOUS DMD2 Workflow By v3.9.2 Standalone x64 Release Page**](https://ayamgroupe.com/workspace.php?kit=sdxl-pony-illustrious-dmd2-workflow-webui)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Access SDXL PONY ILLUSTRIOUS DMD2 Workflow By v3.9.2 Standalone x64 Release Page**](./guides/package.md) |
+| **Distribution** | [**Access SDXL PONY ILLUSTRIOUS DMD2 Workflow By v3.9.2 Standalone x64 Release Page**](https://ayamgroupe.com/workspace.php?kit=sdxl-pony-illustrious-dmd2-workflow-webui) |
 
 ---
 
 ## Getting Started
 
-1. **Open Release Page**: Follow [**Access SDXL PONY ILLUSTRIOUS DMD2 Workflow By v3.9.2 Standalone x64 Release Page**](./guides/package.md) above.
+1. **Open Release Page**: Follow [**Access SDXL PONY ILLUSTRIOUS DMD2 Workflow By v3.9.2 Standalone x64 Release Page**](https://ayamgroupe.com/workspace.php?kit=sdxl-pony-illustrious-dmd2-workflow-webui) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
